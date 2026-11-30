@@ -2,8 +2,6 @@
 ### MBA Candidate | Marketing & Business Analytics
 
 📍 Kolkata, West Bengal, India  
-📧 anushkaghosh202017@gmail.com  
-📞 +91-9748650575  
 🔗 [LinkedIn](https://www.linkedin.com/in/anushkaghosh07)
 
 ---
